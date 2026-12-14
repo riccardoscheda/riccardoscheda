@@ -1,6 +1,6 @@
 ## Hi there 👋 , I'm Riccardo
 
-Here are two of some old projects I worked on:
+Here are two of some old projects I contributed to:
 
 <h3><a href="https://github.com/riccardoscheda/boids_simulation">Flocking Simulation</a></h3>
 <p>A 3D simulation of bird-like flocking in C++, with OpenGL and FLTK. Simple local rules give rise to collective motion. 
