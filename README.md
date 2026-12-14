@@ -2,6 +2,9 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/riccardoscheda/boids_simulation/master/output.gif" width="49%" alt="Boids flocking simulation">
+
+</p>
+<p align="center">
   <img src="https://raw.githubusercontent.com/riccardoscheda/DiffusionProcesses/master/Doublewell.gif" width="49%" alt="Diffusion in a double well">
 </p>
 
