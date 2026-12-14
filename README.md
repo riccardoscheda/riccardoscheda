@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/riccardoscheda/boids_simulation/master/output.gif" width="49%" alt="Boids flocking simulation">
+  <img src="https://raw.githubusercontent.com/riccardoscheda/DiffusionProcesses/master/Doublewell.gif" width="49%" alt="Diffusion in a double well">
+</p>
+
+
 <!--
 **riccardoscheda/riccardoscheda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
