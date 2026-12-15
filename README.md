@@ -9,7 +9,7 @@ Here are two of some old projects I contributed to:
 </p>
 
 <h3><a href="https://github.com/riccardoscheda/DiffusionProcesses">Diffusion Processes</a></h3>
-<p>A Python study of diffusion through Monte Carlo simulation of the Langevin equation, used to estimate the probability density ρ(x,t) and the entropy of the system.</p>
+<p>A study of diffusion through Monte Carlo simulation of the Langevin equation, used to estimate the probability density ρ(x,t) and the entropy of the system.</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/riccardoscheda/DiffusionProcesses/master/Doublewell.gif" width="100%" alt="Diffusion in a double well">
 </p>
